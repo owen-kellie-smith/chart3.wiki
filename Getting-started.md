@@ -1,3 +1,9 @@
+# If you are on Windows
+
+Use https://xampp.site/
+
+# If you are on Linux
+
 To get going on linux, assuming your github project is in ~/chart2 ...
 
 based on https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-16-04
