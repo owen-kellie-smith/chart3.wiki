@@ -65,6 +65,12 @@ Make the pdf and output folders writeable
 `sudo chmod 777 pdf`
 `sudo chmod 777 output`
 
+In http://penguin.linux.test/phpmyadmin/ create database chart2 and add SQL
+
+`GRANT ALL PRIVILEGES ON *.* TO 'makeUpAUserName'@'localhost' IDENTIFIED BY 'makeUpASatisfactoryPassword';`
+
+and import a local copy of chart2sql.zip.
+
 Copy in the pdfs from local storage
 
 Check you can see http://penguin.linux.test/chart3
