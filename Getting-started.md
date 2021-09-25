@@ -7,6 +7,7 @@ Use https://xampp.site/
 Enable linux and install xampp
 
 https://medium.com/@john.stamp/set-up-chromebook-for-web-development-with-a-build-in-linux-subsystem-crostini-65e946aa23
+
 Download the xampp installer from https://www.apachefriends.org/download.html
 
 
