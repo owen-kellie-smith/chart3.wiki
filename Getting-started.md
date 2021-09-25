@@ -37,9 +37,7 @@ Stop apache etc and start xampp
 
 `sudo /opt/lampp/lampp start`
 
-`sudo /opt/lampp/lampp stop`
 
-`sudo /opt/lampp/lampp start`
 
 Check you can see http://penguin.linux.test/
 
