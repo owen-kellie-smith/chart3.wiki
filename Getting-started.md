@@ -13,41 +13,41 @@ Download the xampp installer from https://www.apachefriends.org/download.html
 
 Share the downloads folder with linux and run the xampp installer
 
-`cd /mnt/chromeos/MyFiles/Downloads/
+`cd /mnt/chromeos/MyFiles/Downloads/`
 
-`chmod 755 xampp-linux-x64-7.3.30-0-installer.run 
+`chmod 755 xampp-linux-x64-7.3.30-0-installer.run `
 
-`sudo ./xampp-linux-x64-7.3.30-0-installer.run 
+`sudo ./xampp-linux-x64-7.3.30-0-installer.run `
 
 
 Change Require local to Require all granted in /opt/lampp/etc/extra/httpd-xampp.conf 
 https://stackoverflow.com/questions/21161908/new-xampp-security-concept-access-forbidden-error-403-windows-7-phpmyadmin
 
-`sudo vi /opt/lampp/etc/extra/httpd-xampp.conf 
+`sudo vi /opt/lampp/etc/extra/httpd-xampp.conf `
 
 Stop apache etc and start xampp
 
-`sudo /etc/init.d/apache2 stop
+`sudo /etc/init.d/apache2 stop`
 
-`sudo /etc/init.d/mysql stop
+`sudo /etc/init.d/mysql stop`
 
-`sudo /etc/init.d/proftpd stop
+`sudo /etc/init.d/proftpd stop`
 
-`sudo /opt/lampp/lampp stop
+`sudo /opt/lampp/lampp stop`
 
-`sudo /opt/lampp/lampp start
+`sudo /opt/lampp/lampp start`
 
-`sudo /opt/lampp/lampp stop
+`sudo /opt/lampp/lampp stop`
 
-`sudo /opt/lampp/lampp start
+`sudo /opt/lampp/lampp start`
 
 Check you can see http://penguin.linux.test/
 
 Edit an alternative test file containing say <?php phpinfo(); 
 
-`cd /opt/lampp/htdocs/
+`cd /opt/lampp/htdocs/`
 
-`sudo vi test.php
+`sudo vi test.php`
 
 Check you can see http://penguin.linux.test/test.php
 
