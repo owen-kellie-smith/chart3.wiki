@@ -8,6 +8,8 @@ Enable linux
 
 https://medium.com/@john.stamp/set-up-chromebook-for-web-development-with-a-build-in-linux-subsystem-crostini-65e946aa23
 
+https://support.google.com/pixelbook/thread/6173134/linux-terminal-does-not-start-anymore-after-update-to-chrome-os-74-stable?hl=en
+
 Download the xampp installer from https://www.apachefriends.org/download.html
 
 
