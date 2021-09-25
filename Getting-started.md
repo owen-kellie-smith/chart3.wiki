@@ -49,6 +49,24 @@ Edit an alternative test file containing say <?php phpinfo();
 
 Check you can see http://penguin.linux.test/test.php
 
+Clone the git repo
+
+`cd /opt/lampp/htdocs/`
+
+`sudo git clone https://github.com/owen-kellie-smith/chart3.git`
+
+Set all users to be admins 
+`cd chart3/`
+`sudo vi include_refsC.php` 
+
+Make the pdf and output folders writeable
+`sudo chmod 777 pdf`
+`sudo chmod 777 output`
+
+Copy in the pdfs from local storage
+
+Check you can see http://penguin.linux.test/chart3
+
 # If you are on Linux
 
 To get going on linux, assuming your github project is in ~/chart2 ...
