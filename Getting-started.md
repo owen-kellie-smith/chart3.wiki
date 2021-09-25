@@ -69,7 +69,7 @@ In http://penguin.linux.test/phpmyadmin/ create database chart2 and add SQL
 
 `GRANT ALL PRIVILEGES ON *.* TO 'makeUpAUserName'@'localhost' IDENTIFIED BY 'makeUpASatisfactoryPassword';`
 
-and import a local copy of chart2sql.zip.
+and import (twice) a local copy of chart2sql.zip.
 
 Copy in the pdfs from local storage
 
