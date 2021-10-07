@@ -1,6 +1,6 @@
 # If you are on Windows
 
-Use https://xampp.site/
+Use xampp from https://www.apachefriends.org/download.html
 
 # If you are on a ChromeBook
 
