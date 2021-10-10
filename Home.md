@@ -1,7 +1,7 @@
 # Whatever operating system you are on
 1. You need to have  PHP + MySQL + Apache installed (e.g. install XAMPP / LAMPP depending on your operating system).
 2. Whatever operating system you are on you download the PHP code from https://github.com/owen-kellie-smith/chart3
-3. Whatever operating system you are you add your band-specific content to the pdf/ folder, and you import some band-specific .sql to the database.
+3. Whatever operating system you are you add your band-specific content to the pdf/ folder, and you import some band-specific .sql to the database.  You get your band-specific content from your band (or you make it up).
 
 # If you are on Windows
 
