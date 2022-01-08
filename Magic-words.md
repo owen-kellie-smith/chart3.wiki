@@ -12,11 +12,11 @@ Source: serach for "isset" in Arrangement.php and Gig.php.
 
 ## filesuf
 
-Add the value of filesuf as a suffix to the output filenames.
+(where??) Add the value of filesuf as a suffix to the output filenames.
 
 ## time
 
-Add a hash of the time (i.e. a long apparently random string) to the output file names.
+(where??) Add a hash of the time (i.e. a long apparently random string) to the output file names.
 
 
 ## noContents
@@ -37,7 +37,7 @@ Add a hash of the time (i.e. a long apparently random string) to the output file
 
 ## orderAlpha
 
-Output charts in a gig alphabetically i.e. not in playlist order.
+(on the main page after "GET PDF OF WHOLE SET") Output charts in a gig alphabetically i.e. not in playlist order.
 
 ## playAlong
 
