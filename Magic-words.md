@@ -4,21 +4,21 @@ By "magic words" I mead a [GET parameter](https://en.ryte.com/wiki/GET_Parameter
 
 You can control whether some of the magic words appear via checkboxes.  But some you just have to know (if you felt really energetic you could write a checkbox for them.)
 
-## includeMusic
-
-(on the main page after you click on "GET CHART LIST".) Includes the music (so you get more than just a list).
-
-## includeFiller
-
-(on the main page after you click on "GET CHART LIST".) Pads out the pdf with nearly-blank pages -- annoying for anyone reading the pdf but useful for anyone printing double-sided A3.
-
 ## noNotes
 
-(where?) Excludes notes from the the pdf.
+(on the main page after "GET PDF") Excludes notes from the the pdf.
 
 ## noPad
 
-(where?) Excludes nearly-blank pages from the pdf -- opposite of includeFiller - I don't know which takes precedence.
+(on the edit set list maintenance page after "GET PARTS") Excludes nearly-blank pages from the pdf.
+
+## noContents
+
+(on the edit set list maintenance page after "GET PARTS") Excludes the chart list first page from the pdf.
+
+## byPart
+
+(on the edit set list maintenance page after "GET PARTS") Put all the charts in one pdf per musician.
 
 ## playAlong
 
