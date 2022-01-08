@@ -14,7 +14,7 @@ You can control whether some of the magic words appear via checkboxes.  But some
 
 ## noNotes
 
-(on the main page after "GET PDF") Excludes notes from the the pdf.
+(on the main page after "GET PDF OF WHOLE SET") Excludes notes from the the pdf.
 
 ## noPad
 
