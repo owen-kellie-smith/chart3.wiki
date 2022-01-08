@@ -12,11 +12,11 @@ Source: search for "isset" in [Arrangement.php](https://github.com/owen-kellie-s
 
 ## filesuf
 
-(where??) Add the value of filesuf as a suffix to the output filenames.
+(after you click on a single instrument for a single chart i.e. for an &action=getChart url.) Add the value of filesuf as a prefix [sic] to the output filenames.
 
 ## time
 
-(where??) Add a hash of the time (i.e. a long apparently random string) to the output file names.
+(after you click on a single instrument for a single chart i.e. for an &action=getChart url.) Add a hash of the time (i.e. a long apparently random string) to the output file names.
 
 
 ## noContents
