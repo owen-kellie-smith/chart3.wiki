@@ -14,11 +14,6 @@ Source: search for "isset" in [Arrangement.php](https://github.com/owen-kellie-s
 
 (after you click on a single instrument for a single chart i.e. for an &action=getChart url.) Add the value of filesuf as a prefix [sic] to the output filenames.
 
-## time
-
-(after you click on a single instrument for a single chart i.e. for an &action=getChart url.) Add a hash of the time (i.e. a long apparently random string) to the output file names.
-
-
 ## noContents
 
 (on the edit set list maintenance page after "GET PARTS") Excludes the chart list first page from the pdf.
@@ -42,3 +37,8 @@ Source: search for "isset" in [Arrangement.php](https://github.com/owen-kellie-s
 ## playAlong
 
 (on the main page after "CHANGE GIG").  Turns the set list into a playalong links list e.g. ../chart3/?action=changeGig&gigID=322&playAlong.
+
+## time
+
+(after you click on a single instrument for a single chart i.e. for an &action=getChart url.) Add a hash of the time (i.e. a long apparently random string) to the output file names.
+
