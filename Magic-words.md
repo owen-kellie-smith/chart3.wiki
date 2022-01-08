@@ -22,4 +22,4 @@ You can control whether some of the magic words appear via checkboxes.  But some
 
 ## playAlong
 
-(on the main page).  Turns the set list into a playalong links list e.g. ../chart3/?action=changeGig&gigID=322&playAlong.
+(on the main page after "CHANGE GIG").  Turns the set list into a playalong links list e.g. ../chart3/?action=changeGig&gigID=322&playAlong.
