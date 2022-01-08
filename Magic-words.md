@@ -4,6 +4,14 @@ By "magic words" I mead a [GET parameter](https://en.ryte.com/wiki/GET_Parameter
 
 You can control whether some of the magic words appear via checkboxes.  But some you just have to know (if you felt really energetic you could write a checkbox for them.)
 
+## byPart
+
+(on the edit set list maintenance page after "GET PARTS") Put all the charts in one pdf per musician.
+
+## noContents
+
+(on the edit set list maintenance page after "GET PARTS") Excludes the chart list first page from the pdf.
+
 ## noNotes
 
 (on the main page after "GET PDF") Excludes notes from the the pdf.
@@ -11,14 +19,6 @@ You can control whether some of the magic words appear via checkboxes.  But some
 ## noPad
 
 (on the edit set list maintenance page after "GET PARTS") Excludes nearly-blank pages from the pdf.
-
-## noContents
-
-(on the edit set list maintenance page after "GET PARTS") Excludes the chart list first page from the pdf.
-
-## byPart
-
-(on the edit set list maintenance page after "GET PARTS") Put all the charts in one pdf per musician.
 
 ## playAlong
 
