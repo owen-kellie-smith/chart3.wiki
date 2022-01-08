@@ -20,6 +20,10 @@ You can control whether some of the magic words appear via checkboxes.  But some
 
 (on the edit set list maintenance page after "GET PARTS") Excludes nearly-blank pages from the pdf.
 
+## noTitle
+
+(after you click on a single instrument for a single chart i.e. for an &action=getChart url.  Excludes the contents page.
+
 ## playAlong
 
 (on the main page after "CHANGE GIG").  Turns the set list into a playalong links list e.g. ../chart3/?action=changeGig&gigID=322&playAlong.
