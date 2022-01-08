@@ -4,7 +4,7 @@ By "magic words" I mead a [GET parameter](https://en.ryte.com/wiki/GET_Parameter
 
 You can control whether some of the magic words appear via checkboxes.  But some you just have to know (if you felt really energetic you could write a checkbox for them.)
 
-Source: search for "isset" in Arrangement.php and Gig.php.
+Source: search for "isset" in [Arrangement.php](https://github.com/owen-kellie-smith/chart3/blob/master/Arrangement.php) and [Gig.php](https://github.com/owen-kellie-smith/chart3/blob/master/Gig.php).
 
 ## byPart
 
