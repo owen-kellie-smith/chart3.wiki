@@ -4,7 +4,7 @@ By "magic words" I mead a [GET parameter](https://en.ryte.com/wiki/GET_Parameter
 
 You can control whether some of the magic words appear via checkboxes.  But some you just have to know (if you felt really energetic you could write a checkbox for them.)
 
-Source: serach for "isset" in Arrangement.php and Gig.php.
+Source: search for "isset" in Arrangement.php and Gig.php.
 
 ## byPart
 
@@ -33,7 +33,7 @@ Source: serach for "isset" in Arrangement.php and Gig.php.
 
 ## noTitle
 
-(after you click on a single instrument for a single chart i.e. for an &action=getChart url.  Excludes the contents page.
+(after you click on a single instrument for a single chart i.e. for an &action=getChart url.)  Excludes the contents page.
 
 ## orderAlpha
 
