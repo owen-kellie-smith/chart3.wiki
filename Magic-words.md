@@ -4,9 +4,20 @@ By "magic words" I mead a [GET parameter](https://en.ryte.com/wiki/GET_Parameter
 
 You can control whether some of the magic words appear via checkboxes.  But some you just have to know (if you felt really energetic you could write a checkbox for them.)
 
+Source: serach for "isset" in Arrangement.php and Gig.php.
+
 ## byPart
 
 (on the edit set list maintenance page after "GET PARTS") Put all the charts in one pdf per musician.
+
+## filesuf
+
+Add the value of filesuf as a suffix to the output filenames.
+
+## time
+
+Add a hash of the time (i.e. a long apparently random string) to the output file names.
+
 
 ## noContents
 
@@ -23,6 +34,10 @@ You can control whether some of the magic words appear via checkboxes.  But some
 ## noTitle
 
 (after you click on a single instrument for a single chart i.e. for an &action=getChart url.  Excludes the contents page.
+
+## orderAlpha
+
+Output charts in a gig alphabetically i.e. not in playlist order.
 
 ## playAlong
 
